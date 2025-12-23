@@ -1,0 +1,10 @@
+2025-11-01 19:51:36 - xu load :5024420
+2025-11-01 19:51:36 - luong load :10000
+2025-11-01 19:51:36 - loadData quantity 200
+2025-11-01 19:51:36 - saveData errorQuay s? mi?n phí 200 Item Quay s? mi?n phí
+2025-11-01 19:51:36 - saveData errorkim cýõng v? tr? 100 Item kim cýõng v? tr?
+2025-11-01 19:51:39 - xu load :5024420
+2025-11-01 19:51:39 - luong load :10000
+2025-11-01 19:51:39 - loadData quantity 200
+2025-11-01 19:52:23 - saveData errorQuay s? mi?n phí 200 Item Quay s? mi?n phí
+2025-11-01 19:52:23 - saveData errorkim cýõng v? tr? 100 Item kim cýõng v? tr?
